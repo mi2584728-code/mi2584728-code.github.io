@@ -1,140 +1,243 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>محمد إبراهيم · مطور ويب</title>
-<meta name="description" content="محمد إبراهيم، مطور ويب. أبني تطبيقات ويب كاملة من الواجهة إلى السيرفر: AutoHub، Lumi، City Garage.">
+<meta name="description" content="محمد إبراهيم، مطور ويب: JavaScript و Node.js و SQL و WebGL. ثلاثة مشاريع شغالة على النت.">
 <meta property="og:title" content="محمد إبراهيم · مطور ويب">
-<meta property="og:description" content="تطبيقات ويب كاملة، من الفكرة إلى السيرفر.">
+<meta property="og:description" content="ببني تطبيقات ويب من الفكرة للسيرفر. ثلاثة مشاريع شغالة على النت.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/autohub.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130F'/%3E%3Cpath d='M16 46V18h6l10 14 10-14h6v28h-6V28l-10 13-10-13v18z' fill='%23F7F3EC'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#F6F1E8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#work" data-en="Skip to work">تخطَّ إلى الشغل</a>
 
-<header class="bar">
+<header class="bar" id="top">
   <div class="wrap bar-in">
     <a class="mark" href="#top" aria-label="محمد إبراهيم">
-      <span class="mark-a">م<span>إ</span></span>
-      <span class="mark-b" data-en="Mohamed Ibrahem">محمد إبراهيم</span>
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
     </a>
-
     <nav class="nav">
       <a href="#work" data-en="Work">الشغل</a>
+      <a href="#skills" data-en="Skills">المهارات</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
-
-    <div class="lang" role="group" aria-label="Language / اللغة">
-      <button type="button" data-lang="ar" class="on">ع</button>
-      <button type="button" data-lang="en">EN</button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
   </div>
 </header>
 
-<main id="top">
+<main>
 
+  <!-- ===================== hero ===================== -->
   <section class="hero">
     <div class="wrap hero-in">
+      <div class="portrait">
+        <div class="halo" aria-hidden="true"></div>
+        <img src="assets/portrait.webp" alt="محمد إبراهيم" width="900" height="1007">
+        <p class="portrait-cap mono" data-en="Mohamed Ibrahem — Alexandria">محمد إبراهيم — الإسكندرية</p>
+      </div>
 
       <div class="hero-txt">
         <p class="eyebrow mono"><span class="pip"></span><span data-en="Web developer · Alexandria, Egypt">مطور ويب · الإسكندرية، مصر</span></p>
-
         <h1>
           <span data-en="I build web apps,">ببني تطبيقات ويب</span><br>
           <em data-en="from idea to server.">من الفكرة للسيرفر.</em>
         </h1>
-
         <p class="lead" data-en="Third-year IT student at Borg El Arab Technological University. I work across the whole thing: the interface, the server, and the database. Three projects are running live below, and every one opens from its own link.">طالب في قسم تكنولوجيا المعلومات، جامعة برج العرب التكنولوجية. بشتغل على المشروع كله: الواجهة، والسيرفر، وقاعدة البيانات. تحت ثلاثة مشاريع شغالة على النت، وكل واحد بيفتح من لينكه.</p>
-
         <div class="cta">
           <a class="btn" href="#work"><span data-en="See the work">شوف الشغل</span><span class="arr" aria-hidden="true">↓</span></a>
-          <a class="btn-line" href="https://wa.me/201223291624" target="_blank" rel="noopener"><span data-en="WhatsApp">واتساب</span><span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="https://wa.me/201223291624" target="_blank" rel="noopener"><span data-en="WhatsApp">واتساب</span><span class="arr" aria-hidden="true">↗</span></a>
         </div>
       </div>
-
-      <figure class="portrait">
-        <div class="halo" aria-hidden="true"></div>
-        <img src="assets/portrait.webp" alt="محمد إبراهيم" width="900" height="1007">
-        <figcaption class="mono"><span data-en="Mohamed Ibrahem — Alexandria">محمد إبراهيم — الإسكندرية</span></figcaption>
-      </figure>
-
     </div>
   </section>
 
+  <!-- ===================== stage + figures ===================== -->
+  <section class="band reveal" id="stage">
+    <div class="wrap band-in">
+      <div class="figures">
+        <div class="fig">
+          <span class="fig-n">3</span>
+          <span class="fig-c" data-en="projects running live">مشاريع شغالة على النت</span>
+        </div>
+        <div class="fig">
+          <span class="fig-n">4</span>
+          <span class="fig-c" data-en="years building for the web">سنين في تطوير الويب</span>
+        </div>
+        <div class="fig">
+          <span class="fig-n">2027</span>
+          <span class="fig-c" data-en="expected graduation · IT, Borg El Arab Technological University">التخرج المتوقع · تكنولوجيا المعلومات، جامعة برج العرب التكنولوجية</span>
+        </div>
+      </div>
+
+      <figure class="stage" id="lumi-stage">
+        <div class="stage-bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="stage-url mono">lumi-3d-robot</span>
+          <span class="stage-live mono"><span class="pulse" aria-hidden="true"></span><span data-en="live">شغال</span></span>
+        </div>
+        <div class="stage-canvas">
+          <canvas aria-label="Lumi robot, rotating"></canvas>
+          <img class="stage-still" src="assets/lumi-stage.jpg" alt="Lumi robot" width="1200" height="760">
+          <a class="stage-link" href="https://mi2584728-code.github.io/lumi-3d-robot/" target="_blank" rel="noopener">
+            <span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <figcaption class="stage-cap mono" data-en="Lumi — my own WebGL project, running in this page">لومي — مشروعي، شغال جوه الصفحة دي</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== work ===================== -->
   <section class="work" id="work">
     <div class="wrap">
-
-      <div class="sec-head">
+      <header class="sec-head reveal">
         <p class="eyebrow mono"><span class="pip"></span><span data-en="Selected work">أعمال مختارة</span></p>
         <h2 data-en="Three projects, running live">ثلاثة مشاريع، شغالة على النت</h2>
-      </div>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
 
-      <article class="row">
-        <a class="shot" href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener" aria-label="AutoHub">
-          <img src="assets/autohub.jpg" alt="AutoHub car showroom platform" width="1280" height="800">
+      <article class="proj reveal">
+        <a class="frame" href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener" aria-label="AutoHub">
+          <span class="chrome" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="pill mono">autohub-f1p8.onrender.com</span>
+          </span>
+          <img src="assets/autohub.jpg" alt="AutoHub homepage" width="1600" height="1000" loading="lazy">
+          <span class="frame-cta"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></span>
         </a>
-        <div class="info">
-          <span class="num mono">01</span>
-          <h3>AutoHub</h3>
-          <p data-en="A complete car-showroom platform: a catalogue of 3,023 cars across 695 models and 92 brands, search by model and branch, test-drive booking, buying with a contract and invoice, and an admin dashboard with inventory, sales and reports. Arabic and English interface, Node.js on a SQL database.">منصة كاملة لمعرض سيارات: كتالوج فيه 3,023 عربية على 695 موديل و92 ماركة، بحث بالموديل والفرع، حجز تجربة قيادة، شراء بعقد وفاتورة، ولوحة تحكم فيها المخزون والمبيعات والتقارير. الواجهة عربية وإنجليزي، والسيرفر Node.js على قاعدة بيانات SQL.</p>
-          <p class="meta mono">Node.js · SQL · JavaScript</p>
-          <div class="row-links">
-            <a href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
-            <a href="https://github.com/mi2584728-code/autohub" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+        <div class="proj-info">
+          <div class="proj-main">
+            <span class="num mono">01</span>
+            <h3>AutoHub</h3>
+            <p data-en="A complete car-showroom platform: a catalogue of 3,023 cars across 695 models and 92 brands, search by model and branch, test-drive booking, buying with a contract and invoice, and an admin dashboard with inventory, sales and reports. Arabic and English interface, Node.js on a SQL database.">منصة كاملة لمعرض سيارات: كتالوج فيه 3,023 عربية على 695 موديل و 92 ماركة، بحث بالمويلد والفرع، حجز تجربة قيادة، شراء بعقد وفاتورة، ولوحة تحكم فيها المخزون والمبيعات والتقارير. الواجهة عربية وإنجليزي، والسيرفر Node.js على قاعدة بيانات SQL.</p>
           </div>
-          <p class="note" data-en="Free server: the first open can take up to a minute.">سيرفر مجاني: أول فتح ممكن ياخد لحد دقيقة.</p>
-        </div>
-      </article>
-
-      <article class="row flip">
-        <a class="shot" href="https://mi2584728-code.github.io/lumi-3d-robot/" target="_blank" rel="noopener" aria-label="Lumi">
-          <img src="assets/lumi.jpg" alt="Lumi 3D robot in raw WebGL" width="1280" height="800">
-        </a>
-        <div class="info">
-          <span class="num mono">02</span>
-          <h3>Lumi</h3>
-          <p data-en="A 3D robot written in raw WebGL with no 3D libraries at all: every arm, elbow and leg moves on its own, driven by translation, rotation and scaling matrices, and the whole scene is controlled from buttons under the canvas.">روبوت ثلاثي الأبعاد مكتوب بـ WebGL خام من غير أي مكتبات 3D: كل دراع وكوع ورجل بتتحرك لوحدها بمصفوفات Translation وRotation وScaling، والتحكم كله من أزرار تحت الكانفس.</p>
-          <p class="meta mono">WebGL · JavaScript · 3D</p>
-          <div class="row-links">
-            <a href="https://mi2584728-code.github.io/lumi-3d-robot/" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
-            <a href="https://github.com/mi2584728-code/lumi-3d-robot" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+          <div class="proj-side">
+            <p class="meta mono">Node.js · SQL · JavaScript</p>
+            <div class="row-links">
+              <a href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/mi2584728-code/autohub" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+            <p class="note" data-en="Free server: the first open can take up to a minute.">سيرفر مجاني: أول فتح ممكن ياخد لحد دقيقة.</p>
           </div>
         </div>
       </article>
 
-      <article class="row">
-        <a class="shot" href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener" aria-label="City Garage">
-          <img src="assets/garage.jpg" alt="City Garage parking simulation" width="1280" height="800">
+      <article class="proj reveal">
+        <a class="frame" href="https://mi2584728-code.github.io/lumi-3d-robot/" target="_blank" rel="noopener" aria-label="Lumi">
+          <span class="chrome" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="pill mono">mi2584728-code.github.io/lumi-3d-robot</span>
+          </span>
+          <img src="assets/lumi.jpg" alt="Lumi robot scene" width="1600" height="1000" loading="lazy">
+          <span class="frame-cta"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></span>
         </a>
-        <div class="info">
-          <span class="num mono">03</span>
-          <h3>City Garage</h3>
-          <p data-en="A two-level parking simulation: 60 spaces, a spiral ramp, a lift, entry and exit barriers, pedestrians, a camera that orbits the scene, and live counters for free and occupied spaces.">محاكاة جراج من دورين: 60 مكان، رامب حلزوني، مصعد، بوابات دخول وخروج، مشاة، كاميرا بتلف حوالين المشهد، وعدّاد لايف للأماكن الفاضية والمشغولة.</p>
-          <p class="meta mono">WebGL · JavaScript · Simulation</p>
-          <div class="row-links">
-            <a href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
-            <a href="https://github.com/mi2584728-code/smart-garage" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+        <div class="proj-info">
+          <div class="proj-main">
+            <span class="num mono">02</span>
+            <h3>Lumi</h3>
+            <p data-en="A 3D robot written in raw WebGL with no 3D libraries at all: every arm, elbow and leg moves on its own, driven by translation, rotation and scaling matrices, and the whole scene is controlled from buttons under the canvas.">روبوت ثلاثي الأبعاد مكتوب بـ WebGL خام من غير أي مكتبات 3D: كل دراع وكوع ورجل بيتحرك لوحده بمصفوفات Translation و Rotation و Scaling، والتحكم كله من أزرار تحت الكانفس.</p>
+          </div>
+          <div class="proj-side">
+            <p class="meta mono">WebGL · JavaScript · 3D</p>
+            <div class="row-links">
+              <a href="https://mi2584728-code.github.io/lumi-3d-robot/" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/mi2584728-code/lumi-3d-robot" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </div>
       </article>
 
+      <article class="proj reveal">
+        <a class="frame" href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener" aria-label="City Garage">
+          <span class="chrome" aria-hidden="true">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="pill mono">mi2584728-code.github.io/smart-garage</span>
+          </span>
+          <img src="assets/garage.jpg" alt="City Garage scene" width="1600" height="1000" loading="lazy">
+          <span class="frame-cta"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></span>
+        </a>
+        <div class="proj-info">
+          <div class="proj-main">
+            <span class="num mono">03</span>
+            <h3>City Garage</h3>
+            <p data-en="A two-level parking simulation: 60 spaces, a spiral ramp, a lift, entry and exit barriers, pedestrians, a camera that orbits the scene, and live counters for free and occupied spaces.">محاكاة جراج من دورين: 60 مكان، رامب حلزوني، مصعد، بوابات دخول وخروج، مشاة، كاميرا بتلف حوالين المشهد، وعداد لايف للأماكن الفاضية والمشغولة.</p>
+          </div>
+          <div class="proj-side">
+            <p class="meta mono">WebGL · JavaScript · Simulation</p>
+            <div class="row-links">
+              <a href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener"><span data-en="Open the project">افتح المشروع</span><span class="arr" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/mi2584728-code/smart-garage" target="_blank" rel="noopener"><span data-en="Code">الكود</span><span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
+  <!-- ===================== skills ===================== -->
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow mono"><span class="pip"></span><span data-en="Stack">المهارات</span></p>
+        <h2 data-en="What I build with">بشتغل بإيه</h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+
+      <ul class="skill-grid">
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4c-2 0-2.6 1-2.6 3v2.2c0 1.4-.7 2.3-2.4 2.8 1.7.5 2.4 1.4 2.4 2.8V17c0 2 .6 3 2.6 3"/><path d="M15 4c2 0 2.6 1 2.6 3v2.2c0 1.4.7 2.3 2.4 2.8-1.7.5-2.4 1.4-2.4 2.8V17c0 2-.6 3-2.6 3"/></svg></span>
+          <h3>JavaScript</h3>
+          <p data-en="The language behind all three projects, front and back.">اللغة اللي كل المشاريع مبنية بيها، واجهة وسيرفر.</p>
+        </li>
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 7v10l-8 4.2L4 17V7z"/><circle cx="12" cy="12" r="2.1"/></svg></span>
+          <h3>Node.js</h3>
+          <p data-en="The AutoHub server: routes, sessions, and the admin side.">سيرفر AutoHub: الراوتس والجلسات ولوحة التحكم.</p>
+        </li>
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.6" rx="7" ry="2.8"/><path d="M5 5.6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6"/><path d="M5 11.6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6"/></svg></span>
+          <h3>SQL</h3>
+          <p data-en="Tables, relations and queries for the AutoHub catalogue.">الجداول والعلاقات والاستعلامات في كتالوج AutoHub.</p>
+        </li>
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 8v8l-9 5-9-5V8z"/><path d="M12 3v10m0 0 9-5m-9 5-9-5"/></svg></span>
+          <h3>WebGL</h3>
+          <p data-en="Lumi and City Garage, built from scratch with no 3D library.">Lumi و City Garage، من الصفر ومن غير مكتبات 3D.</p>
+        </li>
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="5.5" r="2.2"/><circle cx="6.5" cy="18.5" r="2.2"/><circle cx="17.5" cy="9" r="2.2"/><path d="M6.5 7.7v8.6"/><path d="M17.5 11.2c0 3.3-2.6 5-6.2 5.7"/></svg></span>
+          <h3>Git</h3>
+          <p data-en="Every project is on GitHub, with its history.">كل مشروع على GitHub بتاريخه.</p>
+        </li>
+        <li class="skill reveal">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 8 4.6 12l3.9 4"/><path d="M15.5 8l3.9 4-3.9 4"/><path d="M13.4 6.4 10.6 17.6"/></svg></span>
+          <h3>HTML / CSS</h3>
+          <p data-en="Arabic and English interfaces, responsive by hand.">واجهات عربية وإنجليزي، ومتجاوبة بالإيد.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== contact ===================== -->
   <section class="contact" id="contact">
     <div class="wrap contact-in">
-      <div class="contact-txt">
+      <div class="contact-txt reveal">
         <p class="eyebrow mono"><span class="pip"></span><span data-en="Contact">تواصل</span></p>
         <h2 data-en="Got something to build?">عندك حاجة تحب نعملها؟</h2>
         <p class="contact-lead" data-en="WhatsApp is the fastest way to reach me. The rest is one click away.">واتساب أسرع طريقة توصلني، وباقي الحسابات على بعد كليك.</p>
       </div>
 
-      <div class="contact-side">
+      <div class="contact-side reveal">
         <a class="btn big" href="https://wa.me/201223291624" target="_blank" rel="noopener">
           <span data-en="Message me on WhatsApp">كلّمني على واتساب</span><span class="arr" aria-hidden="true">↗</span>
         </a>
@@ -157,5 +260,6 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="assets/robot.js" defer></script>
 </body>
 </html>
