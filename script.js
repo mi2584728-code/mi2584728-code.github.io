@@ -1,42 +1,55 @@
+/* Language toggle + scroll reveals. */
 (function () {
+  var KEY = 'mohamed-lang';
   var html = document.documentElement;
-  var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
-  var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
 
-  nodes.forEach(function (n) { n.dataset.ar = n.innerHTML; });
+  function applyLang(lang) {
+    var en = lang === 'en';
+    html.lang = en ? 'en' : 'ar';
+    html.dir = en ? 'ltr' : 'rtl';
+    document.body.classList.toggle('lang-en', en);
+    document.title = en ? 'Mohamed Ibrahem · Web Developer' : 'محمد إبراهيم · مطور ويب';
 
-  var meta = {
-    ar: {
-      title: 'محمد إبراهيم · مطور ويب',
-      desc: 'محمد إبراهيم، مطور ويب. أبني تطبيقات ويب كاملة من الواجهة إلى السيرفر: AutoHub، Lumi، City Garage.'
-    },
-    en: {
-      title: 'Mohamed Ibrahem · Web Developer',
-      desc: 'Mohamed Ibrahem, web developer. Complete web apps from interface to server: AutoHub, Lumi, City Garage.'
+    var nodes = document.querySelectorAll('[data-en]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      if (el.dataset.ar === undefined) el.dataset.ar = el.textContent;
+      el.textContent = en ? el.dataset.en : el.dataset.ar;
     }
-  };
-
-  function setLang(lang) {
-    var ar = lang !== 'en';
-    html.lang = ar ? 'ar' : 'en';
-    html.dir = ar ? 'rtl' : 'ltr';
-    document.body.classList.toggle('lang-en', !ar);
-
-    nodes.forEach(function (n) { n.innerHTML = ar ? n.dataset.ar : n.dataset.en; });
-    buttons.forEach(function (b) { b.classList.toggle('on', b.dataset.lang === (ar ? 'ar' : 'en')); });
-
-    document.title = meta[ar ? 'ar' : 'en'].title;
-    var d = document.querySelector('meta[name="description"]');
-    if (d) d.setAttribute('content', meta[ar ? 'ar' : 'en'].desc);
-
-    try { localStorage.setItem('mohamed-lang', ar ? 'ar' : 'en'); } catch (e) {}
+    var btns = document.querySelectorAll('[data-lang]');
+    for (var j = 0; j < btns.length; j++) {
+      btns[j].setAttribute('aria-pressed', btns[j].dataset.lang === lang ? 'true' : 'false');
+    }
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
   }
 
-  buttons.forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.dataset.lang); });
+  var saved = 'ar';
+  try { saved = localStorage.getItem(KEY) || 'ar'; } catch (e) {}
+  if (saved === 'en') applyLang('en');
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-lang]') : null;
+    if (!b) return;
+    applyLang(b.dataset.lang);
   });
 
-  var saved = null;
-  try { saved = localStorage.getItem('mohamed-lang'); } catch (e) {}
-  if (saved === 'en') setLang('en');
+  /* scroll reveals */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    for (var k = 0; k < items.length; k++) items[k].classList.add('in');
+    return;
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) {
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.06 });
+
+  for (var m = 0; m < items.length; m++) io.observe(items[m]);
 })();
