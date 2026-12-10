@@ -93,7 +93,7 @@ section{scroll-margin-top:92px}
 }
 html[dir="rtl"] .halo{transform:translateX(50%)}
 .portrait img{
-  position:relative;width:100%;max-width:470px;margin-inline:auto;
+  position:relative;width:100%;max-width:470px;height:auto;margin-inline:auto;
   aspect-ratio:1/1.08;object-fit:cover;object-position:50% 0;
   filter:drop-shadow(0 26px 34px rgba(20,17,13,.14));
 }
