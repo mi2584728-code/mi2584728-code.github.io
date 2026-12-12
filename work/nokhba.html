@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النخبة — دراسة حالة · محمد إبراهيم</title>
+<meta name="description" content="النخبة: نظام حجز وإدارة لمركز تعليمي — حجز في ٤ خطوات، حضور، إيصالات، تقرير أسبوعي لولي الأمر، ولوحة إدارة، عربي PWA.">
+<meta property="og:title" content="النخبة — دراسة حالة">
+<meta property="og:description" content="نظام حجز وإدارة لمركز تعليمي، عربي من اليمين للشمال، PWA.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="mark" href="../index.html" aria-label="محمد إبراهيم">
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html#work" data-en="All work">كل الشغل</a>
+      <a href="../index.html#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="cs">
+  <div class="wrap">
+
+    <header class="cs-head">
+      <p class="eyebrow mono"><span class="pip"></span><span data-en="Case study · 04">دراسة حالة · ٠٤</span></p>
+      <h1>النخبة</h1>
+      <p class="cs-lead" data-en="A booking and management system for a teaching centre, Arabic and right-to-left from the first line: the student books in four taps and keeps a reference, and the centre runs attendance, payments, receipts and a weekly report for every parent from one dashboard.">نظام حجز وإدارة لمركز تعليمي، عربي ومن اليمين للشمال من أول سطر: الطالب بيحجز في أربع خطوات وياخد رقم حجز، والسنتر بيدير الحضور والمدفوعات والإيصالات وتقرير أسبوعي لكل ولي أمر من لوحة واحدة.</p>
+    </header>
+
+    <dl class="cs-meta">
+      <div><dt>Stack</dt><dd>HTML · CSS · JavaScript · PWA</dd></div>
+      <div><dt data-en="Type">النوع</dt><dd data-en="Product, Arabic-first">منتج، عربي أولًا</dd></div>
+      <div><dt data-en="Size">الحجم</dt><dd data-en="10 pages, no framework">١٠ صفحات، من غير فريمورك</dd></div>
+      <div><dt data-en="Links">الروابط</dt><dd><a href="https://mi2584728-code.github.io/nokhba-booking/" target="_blank" rel="noopener" dir="ltr">nokhba-booking ↗</a></dd></div>
+    </dl>
+
+    <figure class="cs-fig">
+      <img src="../assets/nokhba.svg" alt="النخبة — صفحة الحجز" width="1600" height="1000">
+      <figcaption data-en="The booking page: sessions, the teacher, the day, the price and the seats left.">صفحة الحجز: الحصص والمدرس واليوم والسعر والمقاعد الفاضية.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+      <div class="cs-main">
+
+        <section class="cs-sec">
+          <h2 data-en="The problem">المشكلة</h2>
+          <p data-en="A small centre runs on WhatsApp and a notebook: a student asks which session has space, the teacher marks attendance on paper, the parent asks how much is left to pay, and nobody can say which session actually made money this month. Everything the centre needs already exists — it is just scattered across four places that do not talk to each other.">سنتر صغير بيمشي على واتساب ونوتة: الطالب بيسأل أنهي حصة فيها مكان، والمدرس بيسجل الحضور على ورق، وولي الأمر بيسأل فاضل عليه كام، ومحدش عارف أنهي حصة جابت فلوس الشهر ده. كل حاجة السنتر محتاجها موجودة أصلًا — بس متفرقة على أربع أماكن مش بتتكلم مع بعض.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What I built">اللي بنيته</h2>
+          <ul class="cs-list">
+            <li data-en="Booking in four steps — name, phone, grade, session — with Egyptian mobile validation, then a booking reference like NK-1052, a copy button and a QR card.">حجز في أربع خطوات — الاسم، الموبايل، الصف، الحصة — مع تحقق من رقم الموبايل المصري، وبعدها رقم حجز زي NK-1052 وزرار كوبي وكارت عليه QR.</li>
+            <li data-en="Sessions show the teacher, the day, the price, the seats left and a fill bar, so the student picks from what is actually available.">كل حصة بتوري المدرس واليوم والسعر والمقاعد الفاضية وشريط إشغال، فالطالب بيختار من المتاح فعلًا.</li>
+            <li data-en="Packages, discount codes, and a loyalty rule where the ninth session is free.">باقات، وأكواد خصم، وبرنامج ولاء: ٨ حصص والتاسعة مجانًا.</li>
+            <li data-en="An admin side for the day's bookings and cash, students with their dues and attendance, sessions and rooms with clash detection, and attendance saved the moment it is marked.">لوحة إدارة لحجوزات النهاردة والتحصيل، والطلاب ديونه وحضورهم، والحصص والقاعات مع كشف التعارض، والحضور بيتحفظ لحظة ما بيتسجل.</li>
+            <li data-en="Absence that calculates itself: any booking whose session has passed without attendance becomes an absence, with a WhatsApp button to tell the parent.">الغياب بيتحسب لوحده: أي حجز عدت حصته من غير تسجيل حضور بيتحول غياب، مع زرار واتساب لإبلاغ ولي الأمر.</li>
+            <li data-en="A numbered receipt for every payment (R-1001) that prints on A4 with two signature lines, and a printable weekly report for each parent with attendance, quiz average, paid, remaining and a WhatsApp button.">إيصال برقم لكل دفعة (R-1001) بيتطبع A4 بخطين توقيع، وتقرير أسبوعي لكل ولي أمر بيتطبع: الحضور، متوسط الكويز، المدفوع، المتبقي، وزرار واتساب.</li>
+            <li data-en="A quiz after every session whose score lands in the parent's report, and a teacher code that opens only that teacher's sessions and students.">كويز بعد كل حصة والدرجة بتنزل في تقرير ولي الأمر، وكود للمدرس بيفتح حصصه وطلابه هو بس.</li>
+            <li data-en="Installable and offline: a service worker keeps the whole app, so it opens with no connection and updates as soon as one arrives. Plus a dark mode and an English version of the public page.">بيتثبت على الموبايل ويفتح من غير نت: service worker بيخزن التطبيق كله، والتحديث بيوصل أول ما النت يرجع. وفيه وضع ليلي ونسخة إنجليزية للصفحة العامة.</li>
+          </ul>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="How it works">إزاي شغال</h2>
+          <p data-en="Ten pages of plain HTML, CSS and JavaScript with no framework and no build step. The data lives in the browser's localStorage, which is honest for a demo and wrong for a real centre: two devices see two different centres. The interface is written so that swapping localStorage for a server is a change in one store module, not in ten pages.">عشر صفحات HTML وCSS وجافاسكريبت من غير فريمورك ومن غير build. البيانات في localStorage بتاع المتصفح، وده صح لديمو وغلط لسنتر حقيقي: جهازين بيشوفوا سنترين. الواجهة مكتوبة بحيث استبدال localStorage بسيرفر يبقى تغيير في موديول واحد مش في عشر صفحات.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What is next">الخطوة الجاية</h2>
+          <p data-en="A server and a shared database, so the desk, the teacher and the parent are looking at the same booking. The demo data — 14 students, 8 sessions, 51 bookings — exists to be replaced.">سيرفر وقاعدة بيانات مشتركة، عشان الاستقبال والمدرس وولي الأمر يبصّوا على نفس الحجز. بيانات الديمو — ١٤ طالب و٨ حصص و٥١ حجز — موجودة عشان تتستبدل.</p>
+        </section>
+
+      </div>
+
+      <aside class="cs-aside">
+        <div class="a-box">
+          <p class="mono">STACK</p>
+          <p>HTML · CSS · JavaScript · localStorage · Service worker</p>
+          <p class="mono" style="margin-top:16px">SCOPE</p>
+          <p data-en="Product design, interface, all ten pages, print layouts, PWA.">تصميم المنتج، والواجهة، والعشر صفحات، ومخرجات الطباعة، والـ PWA.</p>
+        </div>
+        <div class="a-links">
+          <a href="https://mi2584728-code.github.io/nokhba-booking/" target="_blank" rel="noopener"><span data-en="Live demo">الديمو</span><span aria-hidden="true">↗</span></a>
+          <a href="https://mi2584728-code.github.io/nokhba-booking/admin.html" target="_blank" rel="noopener"><span data-en="Admin dashboard">لوحة الإدارة</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/mi2584728-code/nokhba-booking" target="_blank" rel="noopener"><span data-en="Source code">الكود</span><span aria-hidden="true">↗</span></a>
+          <a href="../index.html#work"><span data-en="All projects">كل المشاريع</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="mono" style="margin-top:16px;color:var(--ink-3)" data-en="Demo data is saved in the browser, not on a server.">بيانات الديمو محفوظة في المتصفح مش على سيرفر.</p>
+      </aside>
+    </div>
+
+    <nav class="cs-next">
+      <a href="garage.html"><span class="k" data-en="Previous">السابق</span>City Garage</a>
+      <a href="quizenza.html"><span class="k" data-en="Next">التالي</span>Quizenza</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono" data-en="© 2026 Mohamed Ibrahem">© 2026 محمد إبراهيم</span>
+    <a class="mono" href="../index.html#contact" data-en="Get in touch ↑">تواصل ↑</a>
+  </div>
+</footer>
+<script src="case.js"></script>
+</body>
+</html>
