@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizenza — دراسة حالة · محمد إبراهيم</title>
+<meta name="description" content="Quizenza: تطبيق اختبارات للطلبة — ٨٠ سؤال في ٦ مواد، عربي وإنجليزي، شهادة PDF، ونسخة ديسكتوب بجافا على SQLite.">
+<meta property="og:title" content="Quizenza — دراسة حالة">
+<meta property="og:description" content="تطبيق اختبارات للطلبة، ويب + ديسكتوب، عربي وإنجليزي.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="mark" href="../index.html" aria-label="محمد إبراهيم">
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html#work" data-en="All work">كل الشغل</a>
+      <a href="../index.html#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="cs">
+  <div class="wrap">
+
+    <header class="cs-head">
+      <p class="eyebrow mono"><span class="pip"></span><span data-en="Case study · 05">دراسة حالة · ٠٥</span></p>
+      <h1>Quizenza</h1>
+      <p class="cs-lead" data-en="A quiz app for students that started as a Java course project and grew into a web app: timed exams or untimed practice, an explanation after every question, a review of what you got wrong, a shareable result and a PDF certificate.">تطبيق اختبارات للطلبة بدأ كمشروع كورس بجافا وكبر لنسخة ويب: اختبار بوقت أو تدريب من غير وقت، وشرح بعد كل سؤال، ومراجعة للغلط، ونتيجة تشاركها وشهادة PDF.</p>
+    </header>
+
+    <dl class="cs-meta">
+      <div><dt>Stack</dt><dd>JavaScript · Java Swing · SQLite</dd></div>
+      <div><dt data-en="Type">النوع</dt><dd data-en="Product, two builds">منتج، نسختين</dd></div>
+      <div><dt data-en="Content">المحتوى</dt><dd data-en="80 questions, 6 subjects">٨٠ سؤال، ٦ مواد</dd></div>
+      <div><dt data-en="Links">الروابط</dt><dd><a href="https://mi2584728-code.github.io/quizenza/" target="_blank" rel="noopener" dir="ltr">quizenza ↗</a></dd></div>
+    </dl>
+
+    <figure class="cs-fig">
+      <img src="../assets/quizenza.svg" alt="Quizenza — الصفحة الرئيسية" width="1600" height="1000">
+      <figcaption data-en="The home screen: pick the grade and the subject, then exam or practice.">الشاشة الأولى: اختار الصف والمادة، وبعدها اختبار أو تدريب.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+      <div class="cs-main">
+
+        <section class="cs-sec">
+          <h2 data-en="The problem">المشكلة</h2>
+          <p data-en="A student revising alone gets a score and nothing else. The useful part — why the answer was wrong — is exactly the part a paper test cannot give back, and the part a teacher repeats forty times. Quizenza is built around that one idea: every question is followed by its explanation, and every mistake comes back at the end.">الطالب اللي بيراجع لوحده بياخد درجة ومش بياخد حاجة تانية. الجزء المفيد — ليه الإجابة غلط — هو بالظبط اللي الورقة مش بترجعه، واللي المدرس بيعيده أربعين مرة. Quizenza مبنية على الفكرة دي: كل سؤال وراه شرحه، وكل غلطة بترجع في الآخر.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What I built">اللي بنيته</h2>
+          <ul class="cs-list">
+            <li data-en="Pick a grade and a subject, then a timed exam or practice with no clock.">تختار الصف والمادة، وبعدها اختبار بوقت أو تدريب من غير وقت.</li>
+            <li data-en="An explanation after every question, and a review at the end that shows what you picked, the right answer and why.">شرح بعد كل سؤال، ومراجعة في الآخر بتوريك اختيارك والإجابة الصح والسبب.</li>
+            <li data-en="A result you can share to WhatsApp, and a PDF certificate from sixty percent up.">نتيجة تشاركها على واتساب، وشهادة PDF من ٦٠٪ وطالع.</li>
+            <li data-en="A history of every attempt, a best-scores board and a weekly one, favourites and revision cards.">سجل كل محاولة، ولوحة أفضل النتائج وأسبوعية، ومفضلة، وكروت مراجعة.</li>
+            <li data-en="Eighty questions across six subjects — Java, databases, maths, science, Arabic, English — each with Arabic and English text, four options and an explanation.">٨٠ سؤال في ٦ مواد — جافا وقواعد بيانات ورياضيات وعلوم وعربي وإنجليزي — كل سؤال بعربي وإنجليزي وأربع اختيارات وشرح.</li>
+            <li data-en="Arabic and English interface with one toggle, dark mode, and progress saved after every answer so a closed round can be resumed.">واجهة عربي وإنجليزي بزرار واحد، ووضع ليلي، والتقدم بيتحفظ بعد كل إجابة فتقدر تكمل محاولة اتقفلت.</li>
+            <li data-en="Installable and offline: a service worker keeps the app, the question bank and the assets.">بيتثبت ويفتح من غير نت: service worker بيخزن التطبيق وبنك الأسئلة والملفات.</li>
+            <li data-en="A desktop build from the original brief: Java Swing on SQLite, four tables, ten seeded questions, every attempt saved. Five files and 291 lines, kept deliberately small so it can be explained line by line.">نسخة ديسكتوب من الأصل: Java Swing على SQLite، أربع جداول، ١٠ أسئلة، وكل محاولة متسجلة. خمس ملفات و٢٩١ سطر، صغيرة بشكل مقصود عشان تتشرح سطر سطر.</li>
+          </ul>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="How it works">إزاي شغال</h2>
+          <p data-en="Two codebases, one idea. The web version is plain JavaScript with no framework and no build: the question bank is data, the round is state, and everything is saved in the browser. The desktop version is the course project it came from, in Java Swing on SQLite, kept small because the brief asked for something that could be defended line by line rather than something that showed off.">قاعدتين كود وفكرة واحدة. نسخة الويب جافاسكريبت عادي من غير فريمورك ومن غير build: بنك الأسئلة بيانات، والمحاولة حالة، وكل حاجة محفوظة في المتصفح. ونسخة الديسكتوب هي مشروع الكورس اللي بدأ منه، بـ Java Swing على SQLite، وصغيرة لأن المطلوب كان حاجة تتشرح سطر سطر مش حاجة تتباهى.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What is next">الخطوة الجاية</h2>
+          <p data-en="The bank is the limit: eighty questions is a demo, not a revision plan. The next step is a much larger bank per grade, and a teacher view that shows which question the class keeps getting wrong.">بنك الأسئلة هو الحد: ٨٠ سؤال ديمو مش خطة مراجعة. الخطوة الجاية بنك أكبر بكتير لكل صف، وشاشة للمدرس بتوريه أنهي سؤال الفصل بيغلط فيه دايمًا.</p>
+        </section>
+
+      </div>
+
+      <aside class="cs-aside">
+        <div class="a-box">
+          <p class="mono">STACK</p>
+          <p>JavaScript · Service worker · Java Swing · SQLite</p>
+          <p class="mono" style="margin-top:16px">SCOPE</p>
+          <p data-en="Question bank, interface, both builds, offline, certificate.">بنك الأسئلة، والواجهة، والنسختين، والأوفلاين، والشهادة.</p>
+        </div>
+        <div class="a-links">
+          <a href="https://mi2584728-code.github.io/quizenza/" target="_blank" rel="noopener"><span data-en="Live demo">الديمو</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/mi2584728-code/quizenza" target="_blank" rel="noopener"><span data-en="Source code">الكود</span><span aria-hidden="true">↗</span></a>
+          <a href="../index.html#work"><span data-en="All projects">كل المشاريع</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="mono" style="margin-top:16px;color:var(--ink-3)" data-en="The desktop build is a jar in the same repository.">نسخة الديسكتوب jar في نفس الريبو.</p>
+      </aside>
+    </div>
+
+    <nav class="cs-next">
+      <a href="nokhba.html"><span class="k" data-en="Previous">السابق</span>النخبة</a>
+      <a href="../index.html#work"><span class="k" data-en="Back">رجوع</span><span data-en="All projects">كل المشاريع</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono" data-en="© 2026 Mohamed Ibrahem">© 2026 محمد إبراهيم</span>
+    <a class="mono" href="../index.html#contact" data-en="Get in touch ↑">تواصل ↑</a>
+  </div>
+</footer>
+<script src="case.js"></script>
+</body>
+</html>
