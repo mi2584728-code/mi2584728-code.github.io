@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Garage — دراسة حالة · محمد إبراهيم</title>
+<meta name="description" content="City Garage: محاكاة جراج من دورين بـ WebGL خام — 60 مكان، رامب حلزوني، مصعد، بوابات، وعداد أماكن لايف.">
+<meta property="og:title" content="City Garage — دراسة حالة">
+<meta property="og:description" content="محاكاة جراج من دورين بـ WebGL خام.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="mark" href="../index.html" aria-label="محمد إبراهيم">
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html#work" data-en="All work">كل الشغل</a>
+      <a href="../index.html#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="cs">
+  <div class="wrap">
+
+    <header class="cs-head">
+      <p class="eyebrow mono"><span class="pip"></span><span data-en="Case study · 03">دراسة حالة · ٠٣</span></p>
+      <h1>City Garage</h1>
+      <p class="cs-lead" data-en="A two-level car park simulated in raw WebGL: sixty marked bays, a spiral ramp, a lift, barriers, cars that park themselves and pedestrians in the lanes, with a live count of free and occupied spaces.">جراج من دورين محاكى بـ WebGL خام: ٦٠ مكان معلّم، ورامب حلزوني، ومصعد، وبوابات، وعربيات بتركن لوحدها، ومشاة في الممرات، وعداد لايف للأماكن الفاضية والمشغولة.</p>
+    </header>
+
+    <dl class="cs-meta">
+      <div><dt>Stack</dt><dd>WebGL · JavaScript</dd></div>
+      <div><dt data-en="Type">النوع</dt><dd data-en="Simulation / course project">محاكاة / مشروع كورس</dd></div>
+      <div><dt data-en="Scale">الحجم</dt><dd data-en="60 bays, 2 levels">٦٠ مكان، دورين</dd></div>
+      <div><dt data-en="Links">الروابط</dt><dd><a href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener" dir="ltr">smart-garage ↗</a></dd></div>
+    </dl>
+
+    <figure class="cs-fig">
+      <img src="../assets/garage.jpg" alt="City Garage scene" width="1600" height="1000">
+      <figcaption data-en="The garage from above: bays, lanes, and the live counter in the corner.">الجراج من فوق: الأماكن والممرات والعداد في الركن.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+      <div class="cs-main">
+
+        <section class="cs-sec">
+          <h2 data-en="The problem">المشكلة</h2>
+          <p data-en="A car park is a system, not a model: cars arrive, wait at a barrier, drive to a bay, reverse out and leave, and the number of free spaces has to stay true the whole time. Simulating that in raw WebGL means every one of those movements is a matrix you build yourself, and every state change has to be reflected in the scene and in the counter at once.">الجراج نظام مش مجسم: عربيات بتوصل، بتستنى على بوابة، بتدخل تركن، بتطلع لورا وتمشي، وعدد الأماكن الفاضية لازم يفضل صح طول الوقت. محاكاة ده بـ WebGL خام معناها إن كل حركة من دول مصفوفة تبنيها بنفسك، وكل تغيير حالة لازم يظهر في المشهد وفي العداد في نفس اللحظة.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What I built">اللي بنيته</h2>
+          <ul class="cs-list">
+            <li data-en="Two decks — a ground level and an upper deck — joined by a spiral ramp and a lift.">دورين — أرضي وعلوي — بينهم رامب حلزوني ومصعد.</li>
+            <li data-en="Sixty marked bays with cars arriving at the entry gate, waiting for the barrier, driving in, parking, reversing out and leaving through the exit barrier.">٦٠ مكان معلّم، والعربيات بتوصل عند بوابة الدخول، تستنى الحاجز، تدخل، تركن، تطلع لورا، وتخرج من بوابة الخروج.</li>
+            <li data-en="Pedestrians walking the lanes, and rain falling over the whole scene.">مشاة بيمشوا في الممرات، ومطر نازل على المشهد كله.</li>
+            <li data-en="Every transformation is a hand-built matrix: the ramp, the lift, the wheels, the barriers. A matrix inspector shows the real numbers while the simulation runs.">كل تحويل مصفوفة مبنية بالإيد: الرامب، والمصعد، وعجل العربيات، والحواجز. وفيه مفتش مصفوفات بيعرض الأرقام الحقيقية والمحاكاة شغالة.</li>
+            <li data-en="Camera work that makes the system readable: eight presets, a follow-cam that locks onto a car, a free camera, an auto-orbit, a cinematic fly-through and an orthographic plan view.">كاميرات بتخلي النظام مقروء: ٨ زوايا جاهزة، وكاميرا بتتبع عربية، وكاميرا حرة، ودوران تلقائي، وطيران سينمائي، وعرض مسقط من فوق.</li>
+            <li data-en="A live HUD with free and occupied spaces and the state of each barrier, plus pause, speed control and a manual send-a-car-out command.">HUD لايف فيه الأماكن الفاضية والمشغولة وحالة كل بوابة، مع إيقاف مؤقت وتحكم في السرعة وأمر إخراج عربية.</li>
+            <li data-en="A phone layout: the controls collapse into one toggle and a tap row, and the layout reflows for portrait and landscape.">تخطيط للموبايل: التحكم بيتحول لزرار وصف أزرار تحت، والتخطيط بيعيد ترتيب نفسه للطولي والعرضي.</li>
+          </ul>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="How it works">إزاي شغال</h2>
+          <p data-en="One simulation loop owns the state: which bays are taken, where every car is in its route, which barrier is up. Each frame it advances the cars along their path, recomputes the matrices that place them, and redraws the counter from the same state, so the number on screen cannot drift from the cars on the floor.">لوب محاكاة واحد بيملك الحالة: أنهي أماكن مشغولة، وكل عربية فين في مسارها، وأنهي بوابة مرفوعة. كل فريم بيقدّم العربيات على مسارها، ويعيد حساب المصفوفات اللي بتحطها في مكانها، ويرسم العداد من نفس الحالة، فالرقم اللي على الشاشة مش ممكن يختلف عن العربيات اللي في الجراج.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What is next">الخطوة الجاية</h2>
+          <p data-en="The traffic is scripted, not decided: cars follow fixed routes. The next version would let them choose a bay, queue when the level is full and re-route to the ramp, which turns the animation into something closer to a real dispatch problem.">المرور مكتوب مش متقرر: العربيات بتمشي على مسارات ثابتة. النسخة الجاية تخليها تختار مكان، وتستنى في طابور لما الدور يتملى، وترجع للرامب، وده بيحوّل الأنيميشن لحاجة أقرب لمشكلة توزيع حقيقية.</p>
+        </section>
+
+      </div>
+
+      <aside class="cs-aside">
+        <div class="a-box">
+          <p class="mono">STACK</p>
+          <p>WebGL · JavaScript</p>
+          <p class="mono" style="margin-top:16px">SCOPE</p>
+          <p data-en="Scene, simulation loop, cameras, HUD, phone layout.">المشهد، ولوب المحاكاة، والكاميرات، والـ HUD، وتخطيط الموبايل.</p>
+        </div>
+        <div class="a-links">
+          <a href="https://mi2584728-code.github.io/smart-garage/" target="_blank" rel="noopener"><span data-en="Live demo">الديمو</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/mi2584728-code/smart-garage" target="_blank" rel="noopener"><span data-en="Source code">الكود</span><span aria-hidden="true">↗</span></a>
+          <a href="../index.html#work"><span data-en="All projects">كل المشاريع</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </aside>
+    </div>
+
+    <nav class="cs-next">
+      <a href="lumi.html"><span class="k" data-en="Previous">السابق</span>Lumi</a>
+      <a href="nokhba.html"><span class="k" data-en="Next">التالي</span>النخبة</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono" data-en="© 2026 Mohamed Ibrahem">© 2026 محمد إبراهيم</span>
+    <a class="mono" href="../index.html#contact" data-en="Get in touch ↑">تواصل ↑</a>
+  </div>
+</footer>
+<script src="case.js"></script>
+</body>
+</html>
