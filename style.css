@@ -105,7 +105,7 @@ html[dir="rtl"] .hero h1{max-width:18ch}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .stage-canvas{position:relative;aspect-ratio:16/10;border:1px solid rgba(246,241,232,.16);overflow:hidden;background:#070a10}
 .stage-canvas canvas,.stage-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.stage-link{position:absolute;inset-inline-start:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);padding:10px 16px;font-size:13.5px;font-weight:500;transition:background .3s,color .3s}
+.stage-link{position:absolute;inset-inline-start:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);padding:10px 16px;font-size:13.5px;font-weight:600;transition:background .3s,color .3s}
 .stage-link:hover{background:var(--acc-2);color:#fff}
 .stage-cap{margin-top:12px;color:rgba(246,241,232,.62);font-size:11px}
 
@@ -134,7 +134,7 @@ section{scroll-margin-top:calc(var(--bar) + 12px)}
 .chrome .dots i{background:rgba(20,17,13,.16)}
 .chrome .dots i:first-child{background:var(--acc)}
 .pill{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--ink-3);background:var(--paper);border:1px solid var(--line-2);padding:3px 10px;direction:ltr;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.frame-cta{position:absolute;inset-inline-start:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);padding:11px 18px;font-size:13.5px;font-weight:500;opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease),background .3s}
+.frame-cta{position:absolute;inset-inline-start:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);padding:11px 18px;font-size:13.5px;font-weight:600;opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease),background .3s}
 .frame:hover .frame-cta,.frame:focus-visible .frame-cta{opacity:1;transform:none}
 .frame-cta:hover{background:var(--acc-2)}
 
