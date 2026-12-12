@@ -154,40 +154,41 @@ html[dir="rtl"] .proj-main h3{line-height:1.25}
 .teach{padding-block:var(--sp) 0}
 .teach-in{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--col-gap);align-items:start}
 .teach-main{grid-column:1/8}
-.teach-side{grid-column:9/13;border:1px solid var(--line);padding:24px}
+.teach-side{grid-column:9/13}
 .teach-lead{font-family:"Amiri",serif;font-size:clamp(19px,1.7vw,23px);line-height:1.7;color:var(--ink);max-width:52ch}
-.teach-list{margin-top:clamp(24px,3vw,34px);display:grid;gap:0}
-.teach-list li{display:grid;grid-template-columns:auto 1fr;gap:16px;padding-block:20px;border-top:1px solid var(--line-2)}
-.teach-list .t-n{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;color:var(--acc);padding-top:5px}
-.teach-list h3{font-size:18px;font-weight:600}
+.teach-list{margin-top:clamp(24px,3vw,34px);display:grid;gap:0;border-top:1px solid var(--ink)}
+.teach-list li{display:grid;grid-template-columns:auto 1fr;gap:16px;padding-block:20px;border-bottom:1px solid var(--line-2)}
+.teach-list .t-n{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;color:var(--acc);padding-top:6px}
+.teach-list h3{font-family:"Amiri",serif;font-size:22px;font-weight:700;line-height:1.25}
 .teach-list p{margin-top:6px;color:var(--ink-2);font-size:15.5px;line-height:1.8;max-width:52ch}
-.teach-points{margin-top:16px;display:grid;gap:11px}
-.teach-points li{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2)}
-.teach-points li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--acc);margin-top:9px;flex:none}
+.teach-side .meta{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);border-top:1px solid var(--ink);padding-top:12px}
+.teach-points{display:grid}
+.teach-points li{padding-block:13px;border-bottom:1px solid var(--line-2);font-size:15px;color:var(--ink-2)}
 
 /* ---------- skills ---------- */
 .skills{padding-block:clamp(48px,5vw,76px) var(--sp)}
-.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,3vw,44px)}
-.skill{padding-block:26px;border-top:1px solid var(--line-2)}
-.ico{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid var(--line-2);color:var(--acc);background:transparent;transition:border-color .3s,background .3s}
-.ico svg{width:20px;height:20px;stroke-width:1.5}
-.skill:hover .ico{border-color:var(--acc);background:rgba(198,53,15,.05)}
-.skill h3{margin-top:16px;font-size:18px;font-weight:600;letter-spacing:0}
-.skill p{margin-top:7px;color:var(--ink-2);font-size:14.5px;line-height:1.75;max-width:32ch}
+.skill-grid{display:grid;counter-reset:sk;border-top:1px solid var(--ink)}
+.skill{display:grid;grid-template-columns:54px minmax(140px,210px) 1fr;gap:clamp(14px,2vw,30px);align-items:baseline;padding-block:17px;border-bottom:1px solid var(--line-2)}
+.skill::before{counter-increment:sk;content:counter(sk,decimal-leading-zero);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;color:var(--acc)}
+.skill h3{font-family:"Amiri",serif;font-size:22px;font-weight:700;line-height:1.2;letter-spacing:0}
+.skill p{color:var(--ink-2);font-size:15px;line-height:1.7;max-width:46ch}
 
 /* ---------- contact ---------- */
 .contact{background:var(--stage);color:var(--paper);padding-block:var(--sp)}
 .contact-in{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--col-gap);align-items:end}
-.contact-txt{grid-column:1/7}
-.contact-side{grid-column:8/13}
+.contact-txt{grid-column:1/6}
+.contact-side{grid-column:7/13}
 .contact .eyebrow{color:rgba(246,241,232,.55)}
 .contact h2{font-family:"Amiri",serif;font-weight:700;font-size:clamp(30px,4.4vw,58px);line-height:1.1;margin-top:16px}
 .contact-lead{margin-top:16px;color:rgba(246,241,232,.66);font-size:16px;max-width:40ch}
-.contact-links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 26px}
-.contact-links a{font-size:13px;color:rgba(246,241,232,.72);border-bottom:1px solid rgba(246,241,232,.22);padding-bottom:2px}
-.contact-links a:hover{color:#fff;border-color:var(--acc)}
-.contact .btn.big{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-.contact .btn.big:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.contact-list{border-top:1px solid rgba(246,241,232,.3)}
+.contact-list li{border-bottom:1px solid rgba(246,241,232,.14)}
+.contact-list a{display:grid;grid-template-columns:92px 1fr auto;align-items:baseline;gap:18px;padding-block:17px;color:var(--paper)}
+.contact-list .c-k{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,241,232,.45)}
+.contact-list .c-v{font-family:"Amiri",serif;font-size:21px;line-height:1.35}
+.contact-list .arr{font-size:13px;color:rgba(246,241,232,.5)}
+.contact-list a:hover .c-v,.contact-list a:hover .arr{color:var(--acc)}
+.contact-list li:first-child .c-k{color:var(--acc)}
 
 /* ---------- footer ---------- */
 .foot{border-top:1px solid var(--line-2);padding-block:26px}
@@ -241,7 +242,6 @@ body.lang-en .cv-sec h2{letter-spacing:.16em}
   .proj-side{grid-column:8/13}
   .teach-main{grid-column:1/8}
   .teach-side{grid-column:8/13}
-  .skill-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:760px){
   :root{--bar:70px}
@@ -266,7 +266,12 @@ body.lang-en .cv-sec h2{letter-spacing:.16em}
   .teach-in{grid-template-columns:1fr;gap:26px}
   .teach-main,.teach-side{grid-column:1}
   .skill-grid{grid-template-columns:1fr}
+  .skill{grid-template-columns:34px 1fr;row-gap:5px;padding-block:15px}
+  .skill p{grid-column:2}
+  .teach-list h3{font-size:20px}
   .contact-in{grid-template-columns:1fr;gap:26px}
+  .contact-list a{grid-template-columns:72px 1fr auto;gap:12px;padding-block:15px}
+  .contact-list .c-v{font-size:19px}
   .contact-txt,.contact-side{grid-column:1}
   .work,.teach{padding-block:56px 0}
   .skills{padding-block:40px 60px}
