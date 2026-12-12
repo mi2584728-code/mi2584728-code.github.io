@@ -377,6 +377,22 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.querySelector('.bar'); if(!bar) return;
+  var el=document.createElement('span'); el.className='bar-prog'; el.setAttribute('aria-hidden','true');
+  bar.appendChild(el);
+  var raf=0;
+  function upd(){
+    raf=0;
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    var p=h>0?Math.min(1,Math.max(0,window.scrollY/h)):0;
+    el.style.transform='scaleX('+p.toFixed(4)+')';
+  }
+  addEventListener('scroll',function(){if(!raf) raf=requestAnimationFrame(upd)},{passive:true});
+  addEventListener('resize',upd); upd();
+})();
+</script>
 <script src="script.js"></script>
 <script src="assets/robot.js" defer></script>
 </body>
