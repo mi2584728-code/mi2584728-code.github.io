@@ -364,7 +364,7 @@ html[lang="ar"] .contact h2{letter-spacing:0;line-height:1.14}
 .cv-contact a:hover{color:var(--acc)}
 .cv-actions{margin-top:24px}
 .cv-sec{margin-top:40px}
-.cv-sec h2{font-size:12.5px;letter-spacing:0;color:var(--ink-3);font-family:"IBM Plex Mono",monospace;font-weight:500}
+.cv-sec h2{font-size:13.5px;letter-spacing:0;color:var(--ink-2);font-family:"IBM Plex Mono",monospace;font-weight:500}
 body.lang-en .cv-sec h2{letter-spacing:.16em}
 .cv-sec>p{margin-top:14px;color:var(--ink-2);font-size:16.5px;line-height:1.85}
 .cv-list{margin-top:18px;display:grid;gap:22px}
