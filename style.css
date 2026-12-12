@@ -248,7 +248,8 @@ body.lang-en .cv-sec h2{letter-spacing:.16em}
   .nav{display:none}
   .lang{margin-inline-start:auto}
   .hero-in{grid-template-columns:1fr}
-  .portrait{grid-column:1;grid-row:auto;max-width:320px;margin-bottom:26px}
+  .hero-txt{order:1}
+  .portrait{order:2;grid-column:1;grid-row:auto;max-width:280px;margin-top:32px;margin-bottom:0}
   .portrait img{aspect-ratio:1/1.05}
   .hero-txt{grid-column:1;grid-row:auto}
   .hero h1{font-size:clamp(32px,9vw,44px);max-width:none;line-height:1.1}
