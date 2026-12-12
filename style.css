@@ -197,11 +197,8 @@ html[dir="rtl"] .proj-main h3{line-height:1.25}
 .foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--ink-3);font-size:12px}
 
 /* ---------- motion ---------- */
-@supports (animation-timeline: scroll()){
-  .bar::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--acc);transform:scaleX(0);transform-origin:100% 50%;animation:barprog linear both;animation-timeline:scroll(root block)}
-  html[dir="ltr"] .bar::after{transform-origin:0 50%}
-  @keyframes barprog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-}
+.bar-prog{position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--acc);transform:scaleX(0);transform-origin:100% 50%;will-change:transform}
+html[dir="ltr"] .bar-prog{transform-origin:0 50%}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 .hero-txt>*{animation:rise .9s var(--ease) both}
