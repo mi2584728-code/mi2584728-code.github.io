@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoHub — دراسة حالة · محمد إبراهيم</title>
+<meta name="description" content="AutoHub: منصة معرض سيارات متعدد الفروع — كتالوج، حجز تجربة قيادة، شراء بعقد وفاتورة، ولوحة إدارة، على Node.js و SQL.">
+<meta property="og:title" content="AutoHub — دراسة حالة">
+<meta property="og:description" content="منصة معرض سيارات متعدد الفروع على Node.js و SQL.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="mark" href="../index.html" aria-label="محمد إبراهيم">
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html#work" data-en="All work">كل الشغل</a>
+      <a href="../index.html#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="cs">
+  <div class="wrap">
+
+    <header class="cs-head">
+      <p class="eyebrow mono"><span class="pip"></span><span data-en="Case study · 01">دراسة حالة · ٠١</span></p>
+      <h1>AutoHub</h1>
+      <p class="cs-lead" data-en="A full car-showroom platform for a multi-branch dealer: the customer browses live stock, books a test drive, buys online and keeps every service record; the staff run inventory, sales, invoices and reports from one dashboard.">منصة كاملة لمعرض سيارات متعدد الفروع: العميل يتصفح المخزون الحقيقي، يحجز تجربة قيادة، يشتري أونلاين، ويشوف سجل صيانة عربيته في مكان واحد. والموظف بيدير المخزون والمبيعات والفواتير والتقارير من لوحة واحدة.</p>
+    </header>
+
+    <dl class="cs-meta">
+      <div><dt>Stack</dt><dd>Node.js · SQL · JavaScript</dd></div>
+      <div><dt data-en="Type">النوع</dt><dd data-en="Web platform">منصة ويب كاملة</dd></div>
+      <div><dt data-en="Team">الفريق</dt><dd data-en="Built with team Automatrix">مع فريق Automatrix</dd></div>
+      <div><dt data-en="Links">الروابط</dt><dd><a href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener" dir="ltr">autohub-f1p8.onrender.com ↗</a></dd></div>
+    </dl>
+
+    <figure class="cs-fig">
+      <img src="../assets/autohub.jpg" alt="AutoHub homepage" width="1600" height="1000">
+      <figcaption data-en="The storefront: live stock, filters by brand, body type, fuel, year, price and branch.">واجهة العميل: المخزون، وفلاتر بالماركة والشكل والوقود والسنة والسعر والفرع.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+      <div class="cs-main">
+
+        <section class="cs-sec">
+          <h2 data-en="The problem">المشكلة</h2>
+          <p data-en="A dealer with several branches keeps its cars in one place, its test drives in a notebook, its contracts on paper and its service history in someone's head. The customer sees none of it, and the manager cannot answer the simplest question: how many cars do we have, in which branch, and what did they cost us this month.">معرض بفروع متعددة بيفضل مخزونه في مكان، وتجارب القيادة في نوتة، والعقود على ورق، وسجل الصيانة في دماغ حد. العميل مش شايف حاجة من ده، والمدير مش قادر يجاوب على أبسط سؤال: عندنا كام عربية، في أنهي فرع، وكلفتنا كام الشهر ده.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What I built">اللي بنيته</h2>
+          <ul class="cs-list">
+            <li data-en="A catalogue of around three thousand cars with filters by brand, body type, fuel, year, price and branch, and a stock count that updates as cars are sold.">كتالوج فيه حوالي ٣٠٠٠ عربية بفلاتر بالماركة والشكل والوقود والسنة والسعر والفرع، وعداد مخزون بيتحدث مع كل بيع.</li>
+            <li data-en="Test-drive booking, and buying online with a contract and an invoice generated for every sale.">حجز تجربة قيادة، وشراء أونلاين بعقد وفاتورة بيتولدوا لكل عملية.</li>
+            <li data-en="A service record for every car, kept with the customer instead of in the workshop.">سجل صيانة لكل عربية، محفوظ مع العميل مش في الورشة.</li>
+            <li data-en="An admin dashboard covering inventory, sales, employee performance and maintenance costs, plus the management reports built on top of them.">لوحة إدارة فيها المخزون والمبيعات وأداء الموظفين وتكاليف الصيانة، والتقارير الإدارية مبنية فوقهم.</li>
+            <li data-en="Arabic and English interface on the same data.">واجهة عربية وإنجليزي على نفس البيانات.</li>
+            <li data-en="One command to run: Node.js 22.13 or newer, SQLite built into Node, no database server and no build step.">أمر واحد للتشغيل: Node.js 22.13 أو أحدث، وSQLite جوه Node نفسه، من غير database server ومن غير build.</li>
+            <li data-en="A backup and restore command, fifteen automated tests, and a Docker setup that runs the whole thing with its database on a volume.">أمر نسخ احتياطي واسترجاع، وخمستاشر اختبار آلي، وتشغيل بـ Docker وقاعدة البيانات على volume.</li>
+          </ul>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="How it works">إزاي شغال</h2>
+          <p data-en="The server is Node.js on SQLite: on the first start the app creates its database file and fills it with demo data, and every later start reuses it. That file is the whole state, so a backup is a copy and a reset is a delete — no external service to keep alive, and the same code runs on a laptop and on a free host.">السيرفر Node.js على SQLite: أول تشغيل بيعمل ملف قاعدة البيانات وبيعبيه ببيانات ديمو، وكل تشغيل بعده بيكمل عليه. الملف ده هو الحالة كلها، فالنسخة الاحتياطية نسخة، والريسِت مسح — مفيش خدمة خارجية لازم تفضل شغالة، ونفس الكود بيشتغل على لابتوب وعلى استضافة مجانية.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What is next">الخطوة الجاية</h2>
+          <p data-en="The demo file is the limit: two branches on two machines see two different showrooms. The next step is a shared database and role-based permissions tight enough for a real front desk, which is a server change, not an interface change.">ملف الديمو هو الحد: فرعين على جهازين بيشوفوا معرضين مختلفين. الخطوة الجاية قاعدة بيانات مشتركة وصلاحيات أدوار محكمة تكفي استقبال حقيقي، وده تغيير في السيرفر مش في الواجهة.</p>
+        </section>
+
+      </div>
+
+      <aside class="cs-aside">
+        <div class="a-box">
+          <p class="mono">STACK</p>
+          <p>Node.js · SQL (SQLite) · JavaScript · Docker</p>
+          <p class="mono" style="margin-top:16px">SCOPE</p>
+          <p data-en="Front end, server, database schema, reports, tests.">الواجهة، والسيرفر، وسكيما قاعدة البيانات، والتقارير، والاختبارات.</p>
+        </div>
+        <div class="a-links">
+          <a href="https://autohub-f1p8.onrender.com" target="_blank" rel="noopener"><span data-en="Live demo">الديمو</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/mi2584728-code/autohub" target="_blank" rel="noopener"><span data-en="Source code">الكود</span><span aria-hidden="true">↗</span></a>
+          <a href="../index.html#work"><span data-en="All projects">كل المشاريع</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="mono" style="margin-top:16px;color:var(--ink-3)" data-en="Free host: the first open can take up to a minute.">استضافة مجانية: أول فتح ممكن ياخد لحد دقيقة.</p>
+      </aside>
+    </div>
+
+    <nav class="cs-next">
+      <a href="../index.html#work"><span class="k" data-en="Back">رجوع</span><span data-en="All projects">كل المشاريع</span></a>
+      <a href="lumi.html"><span class="k" data-en="Next">التالي</span>Lumi</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono" data-en="© 2026 Mohamed Ibrahem">© 2026 محمد إبراهيم</span>
+    <a class="mono" href="../index.html#contact" data-en="Get in touch ↑">تواصل ↑</a>
+  </div>
+</footer>
+<script src="case.js"></script>
+</body>
+</html>
