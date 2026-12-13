@@ -53,3 +53,11 @@
 
   for (var m = 0; m < items.length; m++) io.observe(items[m]);
 })();
+
+/* mobile menu: close the panel after tapping a link */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('.mnav-panel a') : null;
+  if (!a) return;
+  var d = a.closest('details');
+  if (d) d.removeAttribute('open');
+});
