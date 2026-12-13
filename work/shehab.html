@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شهاب — دراسة حالة · محمد إبراهيم</title>
+<meta name="description" content="شهاب: لعبة سباق نيون ثلاثية الأبعاد في المتصفح بـWebGL خام، ثلاث مراحل وعقبات وباور أب وتحكم بالكيبورد واللمس.">
+<meta property="og:title" content="شهاب — دراسة حالة">
+<meta property="og:description" content="شهاب: لعبة سباق نيون ثلاثية الأبعاد في المتصفح بـWebGL خام، ثلاث مراحل وعقبات وباور أب وتحكم بالكيبورد واللمس.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mi2584728-code.github.io/work/shehab.html">
+<meta property="og:site_name" content="محمد إبراهيم">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:image" content="https://mi2584728-code.github.io/shehab/screenshots/game-1440.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="شهاب — دراسة حالة">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="شهاب — دراسة حالة">
+<meta name="twitter:description" content="شهاب: لعبة سباق نيون ثلاثية الأبعاد في المتصفح بـWebGL خام، ثلاث مراحل وعقبات وباور أب وتحكم بالكيبورد واللمس.">
+<meta name="twitter:image" content="https://mi2584728-code.github.io/shehab/screenshots/game-1440.png">
+<link rel="canonical" href="https://mi2584728-code.github.io/work/shehab.html">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="case.css">
+</head>
+<body>
+<span id="top" aria-hidden="true"></span>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="../index.html" aria-label="محمد إبراهيم">
+      <span class="mark-a">م<span>.</span></span>
+      <span class="mark-b">محمد إبراهيم</span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html#work" data-en="All work">كل الشغل</a>
+      <a href="../index.html#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+      <details class="mnav">
+        <summary><span data-en="Menu">القائمة</span></summary>
+        <div class="mnav-panel">
+          <a href="../index.html" data-en="Home">الرئيسية</a>
+          <a href="../index.html#work" data-en="All work">كل الشغل</a>
+          <a href="../index.html#contact" data-en="Contact">تواصل</a>
+        </div>
+      </details>
+  </div>
+</header>
+
+<main class="cs">
+  <div class="wrap">
+
+    <header class="cs-head">
+      <p class="eyebrow mono"><span class="pip"></span><span data-en="Case study · 07">دراسة حالة · ٠٧</span></p>
+      <h1>شهاب</h1>
+      <p class="cs-lead" data-en="A neon 3D racing game in the browser: three stages with their own palette and obstacle mix, three shields, speed that climbs with distance, power-ups, and controls that work on a keyboard and on touch.">لعبة سباق نيون ثلاثية الأبعاد في المتصفح: ثلاث مراحل بلوحة ألوان ومزيج عقبات مختلف، وثلاث دروع، وسرعة بتزيد مع المسافة، وباور أب، وتحكم بالكيبورد على الكمبيوتر وبالسحب على الموبايل.</p>
+    </header>
+
+    <dl class="cs-meta">
+      <div><dt>Stack</dt><dd>WebGL · JavaScript · HTML/CSS</dd></div>
+      <div><dt data-en="Type">النوع</dt><dd data-en="Browser game">لعبة في المتصفح</dd></div>
+      <div><dt data-en="Links">الروابط</dt><dd><a href="https://mi2584728-code.github.io/shehab/" target="_blank" rel="noopener" dir="ltr">mi2584728-code.github.io/shehab ↗</a></dd></div>
+    </dl>
+
+    <figure class="cs-fig">
+      <img src="https://mi2584728-code.github.io/shehab/screenshots/game-1440.png" alt="شهاب" width="1600" height="1000">
+      <figcaption data-en="In play: a neon corridor, orange barriers, and the speed and shield counters up top.">اللعب: ممر نيون، حواجز برتقالية، وعدادات السرعة والدرع فوق.</figcaption>
+    </figure>
+
+    <div class="cs-body">
+      <div class="cs-main">
+
+        <section class="cs-sec">
+          <h2 data-en="The problem">المشكلة</h2>
+          <p data-en="Most browser games are either a simple 2D toy or a big project on a ready engine. I wanted to know whether I could build a 3D game with real motion feel without an engine — on the maths alone.">معظم ألعاب المتصفح إما لعبة ثنائية الأبعاد بسيطة، أو مشروع ضخم على محرك جاهز. أنا كنت عايز أعرف هل أقدر أبني لعبة ثلاثية الأبعاد بحسّ حركة حقيقي من غير محرك — بالرياضيات لوحدها.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What I built">اللي بنيته</h2>
+          <ul class="cs-list">
+            <li data-en="Three stages — an asteroid belt, a violet nebula and a sun road — each with its own palette and obstacle mix.">ثلاث مراحل: حزام الكويكبات، السديم البنفسجي، وطريق الشمس، كل واحدة بلوحة ألوان ومزيج عقبات مختلف.</li>
+            <li data-en="Three starting shields with a cap of five; every hit costs a shield and some speed, and speed climbs with distance.">ثلاث دروع في البداية بسقف خمسة، وكل ضربة بتاكل درع وتوقف السرعة شوية، والسرعة بتزيد مع المسافة.</li>
+            <li data-en="Varied obstacles: lane changes, jumps over low barriers and slides under high gates.">عقبات متنوعة: تغيير حارة، قفز فوق الحواجز المنخفضة، وانزلاق تحت البوابات العالية.</li>
+            <li data-en="Power-ups: a magnet, slow motion, double points, an extra shield and temporary shields.">باور أب: مغناطيس، تباطؤ الزمن، نقاط مضاعفة، درع إضافي، ودروع مؤقتة.</li>
+            <li data-en="Full controls on the keyboard and by swipe on phones, with pause, mute and fullscreen.">تحكم كامل على الكيبورد وعلى الموبايل بالسحب، مع إيقاف مؤقت وكتم صوت وملء شاشة.</li>
+          </ul>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="How it works">إزاي شغال</h2>
+          <p data-en="Everything is hand-written: the matrices, the shaders, the player and obstacle geometry. The loop runs on a fixed timestep so motion feels the same on any device, obstacles are generated procedurally ahead of the player and removed behind, and collisions use simple bounding boxes — much faster than anything finer at this speed.">كل حاجة مكتوبة بالإيد: المصفوفات، والشيدرز، وأشكال اللاعب والعقبات. الحلقة بتشتغل بخطوة زمنية ثابتة عشان الحركة تبقى واحدة على أي جهاز، والعقبات بتتولد إجرائيًا قدام اللاعب وبتتشال لما تعدّيه، والتصادم بيتحسب على صناديق محيطة بسيطة أسرع بكتير من أي حاجة أدق في لعبة بالسرعة دي.</p>
+        </section>
+
+        <section class="cs-sec">
+          <h2 data-en="What is next">الخطوة الجاية</h2>
+          <p data-en="Longer stages with a difficulty curve, saving the best score on the device, and music that changes with the stage.">مراحل أطول بصعوبة متدرجة، وحفظ أفضل نتيجة على الجهاز نفسه، وموسيقى تتغير مع المرحلة.</p>
+        </section>
+
+      </div>
+
+      <aside class="cs-aside">
+        <div class="a-box">
+          <p class="mono">STACK</p>
+          <p>WebGL · JavaScript · HTML/CSS</p>
+          <p class="mono" style="margin-top:16px">SCOPE</p>
+          <p data-en="The whole game: the maths, the shaders, the obstacles, the controls and the interface.">اللعبة كلها: الرياضيات، والشيدرز، والعقبات، والتحكم، والواجهة.</p>
+        </div>
+        <div class="a-links">
+          <a href="https://mi2584728-code.github.io/shehab/" target="_blank" rel="noopener"><span data-en="Live demo">الديمو</span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/mi2584728-code/shehab" target="_blank" rel="noopener"><span data-en="Source code">الكود</span><span aria-hidden="true">↗</span></a>
+          <a href="../index.html#work"><span data-en="All projects">كل المشاريع</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="mono" style="margin-top:16px;color:var(--ink-3)" data-en="No 3D engine and no library.">من غير أي محرك 3D ومن غير أي مكتبة.</p>
+      </aside>
+    </div>
+
+    <nav class="cs-next">
+      <a href="tourism.html"><span class="k" data-en="Previous">السابق</span>مصر ٣٦٠</a>
+      <a href="ebni.html"><span class="k" data-en="Next">التالي</span>ابني</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="mono" data-en="© 2026 Mohamed Ibrahem">© 2026 محمد إبراهيم</span>
+    <a class="mono" href="../index.html#contact" data-en="Get in touch ↑">تواصل ↑</a>
+  </div>
+</footer>
+<script src="case.js"></script>
+</body>
+</html>
