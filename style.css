@@ -289,14 +289,17 @@ body.lang-en .cv-sec h2{letter-spacing:.16em}
 /* ---------- print ---------- */
 @media print{
   .bar,.cv-actions,.skip,.frame-cta,.proj-index,.stage-link{display:none!important}
-  body{background:#fff;color:#000;font-size:11.5pt}
+  html,body{background:#fff;color:#000;font-size:11pt;overflow-x:hidden}
   .cv{padding:0}
-  .cv-wrap{max-width:none}
-  .cv-sec{margin-top:18pt}
+  .cv-wrap{max-width:none;width:auto}
+  .cv-sec{margin-top:13pt}
+  .cv-sec h2,.cv-sec h3{break-after:avoid;page-break-after:avoid}
+  .cv-list li,.cv-projects li,.cv-sec p{break-inside:avoid;page-break-inside:avoid}
   a{color:#000!important;border:0!important}
-  .cv-head h1{font-size:26pt}
-  .cv-projects p,.cv-list p,.cv-sec>p{font-size:10.5pt;line-height:1.5}
-  @page{margin:16mm 14mm}
+  .cv-head h1{font-size:24pt}
+  .cv-projects p,.cv-list p,.cv-sec>p{font-size:10pt;line-height:1.45}
+  .cv-foot{margin-top:18pt;break-inside:avoid;page-break-inside:avoid}
+  @page{size:A4;margin:14mm 14mm}
 }
 
 /* ---------- mobile menu: the nav was unreachable under 760px ---------- */
