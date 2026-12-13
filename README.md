@@ -1,5 +1,7 @@
 # Portfolio
 
+![الموقع الشخصي](https://mi2584728-code.github.io/assets/og-home.jpg)
+
 The one-page portfolio behind https://mi2584728-code.github.io/ — plain HTML and CSS, no framework and no build step. Arabic first with an English toggle, and a card for each project with its live link.
 
 | Project | Live |
