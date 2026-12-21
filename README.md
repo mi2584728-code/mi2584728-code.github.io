@@ -22,6 +22,9 @@ Every screenshot in `assets/shots/` is a real capture of the live site, taken at
 | سفرة | https://sofra-5p2b.onrender.com | `work/sofra.html` |
 | مسار | https://masar-academy-77lj.onrender.com | `work/masar.html` |
 | Nurse | https://mi2584728-code.github.io/nurse/ | `work/nurse.html` |
+| موقع الحصص | https://mi2584728-code.github.io/mohamed-ibrahem/ | `work/teaching.html` |
+| EMA Academy | https://mi2584728-code.github.io/EMA-Academy/ | `work/ema.html` |
+| Schokotraum | https://mi2584728-code.github.io/qr_page/ | `work/qr.html` |
 
 ## Run it
 
