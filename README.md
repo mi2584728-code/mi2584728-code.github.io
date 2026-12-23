@@ -20,7 +20,7 @@ Every screenshot in `assets/shots/` is a real capture of the live site, taken at
 | صيدلية عطا | https://pharmacy-atta.onrender.com | `work/pharmacy.html` |
 | سبورة | https://saboora.onrender.com | `work/saboora.html` |
 | سفرة | https://sofra-5p2b.onrender.com | `work/sofra.html` |
-| مسار | https://masar-academy-77lj.onrender.com | `work/masar.html` |
+| مسار | https://masar-production-90870ab3.up.railway.app/courses | `work/masar.html` |
 | Nurse | https://mi2584728-code.github.io/nurse/ | `work/nurse.html` |
 | موقع الحصص | https://mi2584728-code.github.io/mohamed-ibrahem/ | `work/teaching.html` |
 | EMA Academy | https://mi2584728-code.github.io/EMA-Academy/ | `work/ema.html` |
